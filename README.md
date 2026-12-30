@@ -1,16 +1,7 @@
 Hello there 👋
 This is Garima.
 
-⚡ A Software Developer
 
-## Technical Stack
-☑️  Programming Languages: Python, C, Java, C++
-   
-☑️ Artificial Intelligence - Machine Learning: Python, Modules - NumPy, Keras, Tensorflow, Pandas, Scikit, Sklearn, Pytorch, Tensorflow ...
-
-☑️ Web Development: HTML, CSS, JavaScript, React
-
-☑️ Databases: MongoDB, MySQL, Django/Flask
 
 ![Garima's GitHub Stats](https://github-readme-stats-nine-zeta-58.vercel.app/api?username=garimatiwari2004&show_icons=true&include_all_commits=true&count_private=true)
 
